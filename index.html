@@ -15,17 +15,20 @@
 
 		<!-- ===== Hero ===== -->
 		<header class="hero">
-			<div class="container">
-				<h1>Fillipe Goulart</h1>
-				<p class="tagline">Optimization &amp; Python consulting — routing, scheduling and assignment
-					problems, from mathematical model to production code.</p>
-				<p class="lead">DSc in optimization for power systems, years of applied operations research
-					in logistics and public transport, and a habit of shipping: the models I build end up as
-					web services and tools that operations teams actually use.</p>
-				<div class="button-row">
-					<a class="button button-primary" href="mailto:fillipe.gsm@tutanota.com">Get in touch</a>
-					<a class="button button-outline" href="https://github.com/fillipe-gsm" target="_blank" rel="noopener">GitHub</a>
+			<div class="container hero-inner">
+				<div class="hero-text">
+					<h1>Fillipe Goulart</h1>
+					<p class="tagline">Optimization &amp; Python consulting — routing, scheduling and assignment
+						problems, from mathematical model to production code.</p>
+					<p class="lead">DSc in optimization for power systems, years of applied operations research
+						in logistics and public transport, and a habit of shipping: the models I build end up as
+						web services and tools that operations teams actually use.</p>
+					<div class="button-row">
+						<a class="button button-primary" href="mailto:fillipe.gsm@tutanota.com">Get in touch</a>
+						<a class="button button-outline" href="https://github.com/fillipe-gsm" target="_blank" rel="noopener">GitHub</a>
+					</div>
 				</div>
+				<img class="avatar" src="img/profile_picture.jpeg" alt="Fillipe Goulart" width="270" height="360">
 			</div>
 		</header>
 
@@ -67,8 +70,9 @@
 						optimization over a typical day's demand. Deployed the result as a web service used by
 						operations teams, with a fast execution step for packages arriving day to day.</p>
 						<p><strong>Result.</strong> The system went live ahead of Black Friday and ran stably
-						through the year's peak week, receiving almost 100k packages a day in large cities such as São Paulo.
-						It became the company's standard planning tool for this
+						through the year's peak week, receiving almost 100k packages a day in large cities such as São Paulo
+						— and, the main operational goal, no facility was overloaded during the Black Friday peak
+						in the implementation year. It became the company's standard planning tool for this
 						decision, and the method was published at the Brazilian Symposium on Operations Research
 						(<a href="https://proceedings.science/sbpo/sbpo-2022/trabalhos/a-territory-based-approach-for-the-facility-assignment-problem-with-a-minimum-co?lang=en" target="_blank" rel="noopener">SBPO 2022</a>).</p>
 						<p class="cs-stack">Python · PuLP · COIN-OR · Flask</p>
@@ -81,12 +85,15 @@
 						with driver schedules that respect labor rules and minimize cost — a large combinatorial
 						problem solved mostly by hand or with rigid tools before platforms like this existed.</p>
 						<p><strong>Approach.</strong> As algorithm developer on the platform's core crew
-						optimization engine: mathematical modeling improvements, new features, and scalability
-						work on multi-gigabyte schedule data, validated against real networks and labor rules
-						from agencies in several countries.</p>
-						<p><strong>Result.</strong> The engine produces rule-compliant, cost-efficient schedules
-						for real-world transit networks at scale, used daily by operators as part of their
-						planning workflow. New features were validated by users and maintained as well.</p>
+						optimization engine, whose goal was reducing operators' crew costs. My main contributions
+						were adding and validating new features: every change went through modeling and results
+						experimentation against real networks and labor rules from agencies in several countries,
+						to prevent code and metrics regressions. The work also included scalability improvements
+						on multi-gigabyte schedule data.</p>
+						<p><strong>Result.</strong> New capabilities landed without regressions in schedule
+						quality, keeping the engine's outputs trustworthy as the platform evolved. It produces
+						rule-compliant, cost-efficient schedules for real-world transit networks at scale, used
+						daily by operators as part of their planning workflow.</p>
 						<p class="cs-stack">Python · Linear Programming · Integer Programming · large-scale data processing</p>
 					</article>
 
@@ -146,6 +153,19 @@
 						<li>Permutation-based optimization for the load restoration problem — <em>Int. J. of Electrical Power &amp; Energy Systems, 2018</em>.</li>
 					</ul>
 					<p class="pubs-note">Full list on <a href="https://github.com/fillipe-gsm" target="_blank" rel="noopener">GitHub</a> or on request.</p>
+				</div>
+			</section>
+
+			<!-- ===== Web development (supporting skill, deliberately near the bottom) ===== -->
+			<section class="section">
+				<div class="container">
+					<h2>Backend &amp; small web apps</h2>
+					<p class="aside-box">I also take backend and full-stack gigs when a project calls for it —
+					REST APIs and small web applications with <strong>Flask, FastAPI and Bottle</strong>, plus
+					production Django experience from earlier roles. It's the same skill set the consulting
+					work rests on: a model is only useful once it's deployed as something your team can open
+					and use, so building the web service around an optimization engine has been part of most
+					of my projects.</p>
 				</div>
 			</section>
 		</main>

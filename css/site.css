@@ -72,7 +72,27 @@ strong { font-weight: 500; color: #4d5b66; }
   border-bottom: 0.1rem solid #e1e1e1;
 }
 
+.hero-inner {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+}
+
+.hero-text { flex: 1 1 auto; }
+
 .hero h1 { margin-bottom: 0.8rem; }
+
+.avatar {
+  flex: 0 0 auto;
+  width: 13.5rem;
+  height: 13.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+  /* Tweak the crop if needed: percentage moves the visible window down the portrait. */
+  object-position: center 30%;
+  border: 0.3rem solid #fff;
+  box-shadow: 0 0 0 0.1rem #d1d1d1;
+}
 
 .tagline {
   font-size: 2.1rem;
@@ -196,6 +216,14 @@ strong { font-weight: 500; color: #4d5b66; }
   margin-top: 1.6rem;
 }
 
+/* --- Aside (web dev note) --- */
+.aside-box {
+  background-color: #f4f5f6;
+  border-radius: 0.4rem;
+  padding: 1.6rem 2rem;
+  margin-bottom: 0;
+}
+
 /* --- Footer --- */
 .footer {
   padding: 5.6rem 0 4.8rem;
@@ -215,4 +243,10 @@ strong { font-weight: 500; color: #4d5b66; }
   h3 { font-size: 2.0rem; }
   .hero { padding: 4.8rem 0 4rem; }
   .case-study { padding: 2rem 1.6rem; }
+  .hero-inner {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    gap: 2.4rem;
+  }
+  .avatar { width: 9.6rem; height: 9.6rem; }
 }
